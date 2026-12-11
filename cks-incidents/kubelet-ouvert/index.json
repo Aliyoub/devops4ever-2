@@ -1,0 +1,25 @@
+{
+  "title": "CKS · Le kubelet qui répondait à tout le monde",
+  "description": "Incident kubelet : le port 10250 d'un nœud répond sans identifiant. Trouver les paramètres qui l'ouvrent, refermer l'accès sans casser kubectl logs, puis corriger un droit nodes/proxy trop large.",
+  "difficulty": "advanced",
+  "time": "30",
+  "details": {
+    "intro": {
+      "text": "intro/text.md",
+      "background": "intro/background.sh",
+      "foreground": "intro/foreground.sh"
+    },
+    "steps": [
+      { "title": "Constater : le kubelet répond-il sans identifiant ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Comprendre : d'où viennent ces réglages ?", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Corriger le kubelet de node01", "text": "step3/text.md", "verify": "step3/verify.sh" },
+      { "title": "Corriger le droit nodes/proxy de la supervision", "text": "step4/text.md", "verify": "step4/verify.sh" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}

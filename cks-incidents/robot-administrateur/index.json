@@ -1,0 +1,25 @@
+{
+  "title": "CKS · Le robot qui s'était nommé administrateur",
+  "description": "Incident RBAC : un compte d'automatisation s'est attribué cluster-admin grâce aux verbes bind et escalate. Enquêter, contenir, puis réduire ses droits au strict nécessaire.",
+  "difficulty": "advanced",
+  "time": "25",
+  "details": {
+    "intro": {
+      "text": "intro/text.md",
+      "background": "intro/background.sh",
+      "foreground": "intro/foreground.sh"
+    },
+    "steps": [
+      { "title": "Enquêter : d'où vient ce cluster-admin ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Contenir : retirer le binding et révoquer le jeton", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Corriger : un rôle au plus juste", "text": "step3/text.md", "verify": "step3/verify.sh" },
+      { "title": "Prouver : le robot fait son travail, et rien de plus", "text": "step4/text.md", "verify": "step4/verify.sh" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
