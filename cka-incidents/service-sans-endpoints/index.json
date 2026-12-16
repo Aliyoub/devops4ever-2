@@ -1,0 +1,16 @@
+{
+  "title": "CKA · Le service qui ne menait nulle part",
+  "description": "Incident réseau : les Pods sont Running et Ready, mais leur Service ne répond pas. Suivre la démarche officielle de dépannage des Services, trouver le sélecteur fautif, le corriger et prouver que le Service répond.",
+  "difficulty": "beginner",
+  "time": "15",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : le Service a-t-il des Pods derrière lui ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Corriger le sélecteur du Service", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Prouver : le Service répond depuis le cluster", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

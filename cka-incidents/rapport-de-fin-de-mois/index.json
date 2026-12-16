@@ -1,0 +1,16 @@
+{
+  "title": "CKA · Le rapport de fin de mois",
+  "description": "Incident ressources : le Pod de facturation redémarre en boucle le dernier soir du mois, et ses journaux s'arrêtent net. Lire la raison de l'arrêt, puis fixer une request et une limite mémoire adaptées au besoin réel.",
+  "difficulty": "beginner",
+  "time": "15",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : pourquoi le conteneur s'arrête-t-il ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Lire les journaux de l'instance qui a planté", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Corriger la request et la limite mémoire", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

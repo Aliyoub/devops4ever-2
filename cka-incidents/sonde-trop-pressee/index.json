@@ -1,0 +1,16 @@
+{
+  "title": "CKA · La sonde trop pressée",
+  "description": "Incident sondes : juste après la mise en production d'une nouvelle version, ses Pods redémarrent en boucle. Lire les événements, revenir à la version précédente, puis redéployer avec une sonde de démarrage.",
+  "difficulty": "intermediate",
+  "time": "20",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : qui tue le conteneur ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Rétablir le service", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Redéployer la version 3 avec une sonde de démarrage", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}
