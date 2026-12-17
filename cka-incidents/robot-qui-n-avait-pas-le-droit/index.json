@@ -1,0 +1,16 @@
+{
+  "title": "CKA · Le robot qui n'avait pas le droit",
+  "description": "Incident RBAC : la chaîne de déploiement reçoit Forbidden dans un seul namespace. Interroger l'autorisation avec kubectl auth can-i, trouver le sujet mal écrit dans le RoleBinding, puis le corriger sans accorder plus de droits que nécessaire.",
+  "difficulty": "beginner",
+  "time": "15",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Poser la question à l'API, avec la bonne identité", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Lire le RoleBinding du namespace", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Corriger le sujet, et rien de plus", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-1node" }
+}

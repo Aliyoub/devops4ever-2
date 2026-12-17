@@ -1,0 +1,17 @@
+{
+  "title": "CKA · Les noms qui ne répondaient plus",
+  "description": "Incident DNS : toutes les applications échouent en même temps à résoudre les noms de services. Suivre la démarche officielle de dépannage DNS, trouver pourquoi CoreDNS ne tourne plus, neutraliser la cause, puis rétablir la résolution.",
+  "difficulty": "intermediate",
+  "time": "20",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : la résolution DNS fonctionne-t-elle ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Chercher les Pods et les endpoints du DNS", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Neutraliser la cause", "text": "step3/text.md", "verify": "step3/verify.sh" },
+      { "title": "Rétablir CoreDNS et prouver que les noms répondent", "text": "step4/text.md", "verify": "step4/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

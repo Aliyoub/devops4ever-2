@@ -1,0 +1,16 @@
+{
+  "title": "CKA · Les Pods qui attendaient leur tour",
+  "description": "Incident de planification : après une montée en charge, des Pods restent en Pending alors que les nœuds sont peu utilisés. Lire les messages du scheduler, comprendre le rôle des requests et des taints, puis corriger la request CPU.",
+  "difficulty": "intermediate",
+  "time": "20",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : pourquoi ces Pods restent-ils en Pending ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Comprendre : le nœud que le scheduler écarte", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Corriger la request CPU", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}
