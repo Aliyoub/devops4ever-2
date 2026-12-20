@@ -10,7 +10,7 @@ A-t-il des endpoints ? Les EndpointSlices d'un Service portent le label `kuberne
 kubectl get endpointslices -l kubernetes.io/service-name=suivi-colis
 ```{{exec}}
 
-La colonne ENDPOINTS affiche `<none>`. Comparez le sélecteur du Service aux labels des Pods :
+La colonne ENDPOINTS affiche `<unset>` : la tranche existe, mais ne contient aucune adresse. Comparez le sélecteur du Service aux labels des Pods :
 
 ```plain
 kubectl get pods --show-labels
