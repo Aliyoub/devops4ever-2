@@ -1,0 +1,16 @@
+{
+  "title": "CKAD · L'export qui ne finissait jamais",
+  "description": "Incident de traitement par lots : depuis l'ajout d'un expéditeur de journaux, le Job d'export ne se termine plus et le CronJob saute les exécutions suivantes. Trouver le conteneur qui bloque, le déclarer en sidecar natif, puis lancer un export de rattrapage.",
+  "difficulty": "intermediate",
+  "time": "20",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : quel conteneur empêche le Job de finir ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Déclarer l'expéditeur en sidecar natif", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Débloquer et rattraper l'export", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}

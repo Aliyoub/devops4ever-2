@@ -1,0 +1,16 @@
+{
+  "title": "CKAD · La mise à jour qui attendait une place",
+  "description": "Incident de mise à jour : un correctif ne se déploie pas, aucun nouveau Pod n'apparaît. Lire les conditions du Deployment, comprendre le conflit entre la stratégie « zéro coupure » et le ResourceQuota du namespace, puis débloquer la mise à jour de deux façons.",
+  "difficulty": "intermediate",
+  "time": "20",
+  "details": {
+    "intro": { "text": "intro/text.md", "background": "intro/background.sh", "foreground": "intro/foreground.sh" },
+    "steps": [
+      { "title": "Constater : pourquoi aucun nouveau Pod ?", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Faire la place d'un Pod pour maxSurge", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Mettre à jour sans place supplémentaire", "text": "step3/text.md", "verify": "step3/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "kubernetes-kubeadm-2nodes" }
+}
